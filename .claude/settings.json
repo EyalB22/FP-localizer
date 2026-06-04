@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m unittest test_visualization.py)",
+      "Bash(python -m unittest discover -p \"test_*.py\" -v)",
+      "Bash(python -m unittest test_smoke.py -v)",
+      "Bash(MPLBACKEND=Agg python train.py)",
+      "Bash(python -m unittest discover -p \"test_*.py\")"
+    ]
+  }
+}
